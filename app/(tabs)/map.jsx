@@ -1,5 +1,6 @@
 import React from 'react';
 import { Dimensions, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Colors } from '../../constants/Colors';
 
 const { width } = Dimensions.get('window');
 
@@ -8,7 +9,7 @@ const markers = [
     key: 'start',
     title: 'Baranga Hall',
     coordinate: { x: 40, y: 60 },
-    color: '#4CD964',
+    color: Colors.light.primary,
     icon: '🏢',
   },
   {
@@ -22,21 +23,21 @@ const markers = [
     key: 'zone1',
     title: 'Zone 3',
     coordinate: { x: 200, y: 80 },
-    color: '#FFD600',
+    color: Colors.light.accent,
     icon: '📍',
   },
   {
     key: 'zone2',
     title: 'Zone 3',
     coordinate: { x: 250, y: 160 },
-    color: '#FFD600',
+    color: Colors.light.accent,
     icon: '📍',
   },
   {
     key: 'user',
     title: 'Your Location',
     coordinate: { x: 70, y: 150 },
-    color: '#2196F3',
+    color: Colors.light.primary,
     icon: '🧑',
   },
 ];
@@ -107,17 +108,17 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingTop: 50,
     paddingBottom: 10,
-    backgroundColor: '#fff',
+    backgroundColor: Colors.light.accent,
     zIndex: 2,
   },
   routeTitle: {
     fontSize: 18,
     fontWeight: '600',
-    color: '#222',
+    color: Colors.light.primary,
   },
   allRoutes: {
     fontSize: 15,
-    color: '#007AFF',
+    color: Colors.light.primary,
     fontWeight: '500',
   },
   fakeMap: {
@@ -137,7 +138,7 @@ const styles = StyleSheet.create({
     top: 70,
     width: 220,
     height: 4,
-    backgroundColor: '#007AFF',
+    backgroundColor: Colors.light.primary,
     borderRadius: 2,
     transform: [{ rotate: '20deg' }],
     opacity: 0.5,
@@ -150,7 +151,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 2,
-    borderColor: '#fff',
+    borderColor: Colors.light.background,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.2,
@@ -164,7 +165,7 @@ const styles = StyleSheet.create({
   },
   fakeMarkerLabel: {
     fontSize: 10,
-    color: '#333',
+    color: Colors.light.inputBorder,
     marginTop: 0,
     textAlign: 'center',
   },
@@ -186,12 +187,12 @@ const styles = StyleSheet.create({
   timeText: {
     fontSize: 18,
     fontWeight: '600',
-    color: '#222',
+    color: Colors.light.primary,
     marginBottom: 2,
   },
   barangayText: {
     fontSize: 15,
-    color: '#666',
+    color: Colors.light.inputBorder,
     marginBottom: 8,
   },
   badgeRow: {
@@ -206,7 +207,7 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   badgeText: {
-    color: '#34C759',
+    color: Colors.light.primary,
     fontWeight: '500',
     fontSize: 13,
   },
@@ -216,7 +217,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
   },
   collectButton: {
-    backgroundColor: '#34C759',
+    backgroundColor: Colors.light.primary,
     borderRadius: 8,
     paddingVertical: 12,
     paddingHorizontal: 18,
@@ -225,7 +226,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   collectButtonText: {
-    color: '#fff',
+    color: Colors.light.background,
     fontWeight: '600',
     fontSize: 16,
   },
@@ -238,7 +239,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   issueButtonText: {
-    color: '#222',
+    color: Colors.light.primary,
     fontWeight: '600',
     fontSize: 16,
   },

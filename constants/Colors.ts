@@ -5,22 +5,34 @@
 
 const tintColorLight = '#8BC500';
 const tintColorDark = '#8BC500';
+const primaryGreen = '#4BAE4F'; // Main green for buttons/icons
+const accentYellow = '#F6F6B4'; // Accent yellow for secondary buttons
+const inputBorderGray = '#BDBDBD'; // Input border/placeholder
+const placeholderGray = '#BDBDBD';
 
 export const Colors = {
   light: {
     text: '#11181C',
     background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    tint: primaryGreen,
+    icon: primaryGreen,
+    tabIconDefault: inputBorderGray,
+    tabIconSelected: primaryGreen,
+    primary: primaryGreen,
+    accent: accentYellow,
+    inputBorder: inputBorderGray,
+    placeholder: placeholderGray,
   },
   dark: {
     text: '#ECEDEE',
     background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    tint: primaryGreen,
+    icon: primaryGreen,
+    tabIconDefault: inputBorderGray,
+    tabIconSelected: primaryGreen,
+    primary: primaryGreen,
+    accent: accentYellow,
+    inputBorder: inputBorderGray,
+    placeholder: placeholderGray,
   },
 };

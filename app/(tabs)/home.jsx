@@ -1,6 +1,7 @@
 import { AlertCircle, Home, MapPin } from 'lucide-react-native';
 import React from 'react';
 import { Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Colors } from '../../constants/Colors';
 
 export default function LandingScreen() {
   return (
@@ -40,12 +41,12 @@ export default function LandingScreen() {
           <Text style={styles.sectionTitle}>Quick Action</Text>
           <View style={styles.quickActionGrid}>
             <View style={styles.quickActionCard}>
-              <Home size={24} color="#8BC500" />
+              <Home size={24} color={Colors.light.primary} />
               <Text style={styles.quickActionNumber}>6</Text>
               <Text style={styles.quickActionLabel}>Assigned Routes</Text>
             </View>
             <View style={styles.quickActionCard}>
-              <MapPin size={24} color="#8BC500" />
+              <MapPin size={24} color={Colors.light.primary} />
               <Text style={styles.quickActionNumber}>2</Text>
               <Text style={styles.quickActionLabel}>Areas Collected</Text>
             </View>
@@ -195,7 +196,7 @@ const styles = StyleSheet.create({
   sectionTitle: {
     fontSize: 18,
     fontWeight: '600',
-    color: '#8BC500',
+    color: Colors.light.primary,
     marginBottom: 12,
   },
   quickActionGrid: {
@@ -204,7 +205,7 @@ const styles = StyleSheet.create({
   },
   quickActionCard: {
     width: '48%',
-    backgroundColor: '#E8F5E8',
+    backgroundColor: Colors.light.accent,
     padding: 16,
     borderRadius: 12,
     alignItems: 'center',
@@ -212,7 +213,7 @@ const styles = StyleSheet.create({
   quickActionNumber: {
     fontSize: 32,
     fontWeight: 'bold',
-    color: '#8BC500',
+    color: Colors.light.primary,
     marginTop: 8,
   },
   quickActionLabel: {
@@ -222,7 +223,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   nextStopCard: {
-    backgroundColor: '#8BC500',
+    backgroundColor: Colors.light.primary,
     borderRadius: 12,
     padding: 16,
     flexDirection: 'row',
@@ -234,38 +235,38 @@ const styles = StyleSheet.create({
   },
   nextStopLabel: {
     fontSize: 14,
-    color: '#fff',
+    color: Colors.light.background,
     marginBottom: 4,
   },
   nextStopLocation: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#fff',
+    color: Colors.light.background,
     marginBottom: 2,
   },
   nextStopTime: {
     fontSize: 16,
-    color: '#fff',
+    color: Colors.light.background,
   },
   timeCircle: {
     width: 80,
     height: 80,
     borderRadius: 40,
-    backgroundColor: '#fff',
+    backgroundColor: Colors.light.accent,
     justifyContent: 'center',
     alignItems: 'center',
   },
   timeText: {
     fontSize: 12,
     fontWeight: 'bold',
-    color: '#8BC500',
+    color: Colors.light.primary,
     textAlign: 'center',
   },
   scheduleList: {
     gap: 8,
   },
   scheduleItem: {
-    backgroundColor: '#E8F5E8',
+    backgroundColor: Colors.light.accent,
     borderRadius: 12,
     padding: 16,
     flexDirection: 'row',
@@ -279,7 +280,7 @@ const styles = StyleSheet.create({
   },
   scheduleLocation: {
     fontSize: 16,
-    color: '#333',
+    color: Colors.light.primary,
     textAlign: 'left',
     flex: 1,
     marginLeft: 150,
